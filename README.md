@@ -5,6 +5,8 @@
 
 <p align="center">
   <strong>Edit video from the AI assistant you already use.</strong><br>
+  <a href="https://github.com/cinlink/cinlink/releases/latest"><strong>↓ Download for macOS (Apple silicon)</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/cinlink/cinlink/releases/latest"><strong>↓ Download for Windows (x64)</strong></a><br>
   <a href="https://cinlink.ai/mcp/?lang=en#setup">Connect your assistant</a> ·
   <a href="https://cinlink.ai/#examples">Watch the demos</a> ·
   <a href="https://github.com/cinlink/cinlink/blob/main/README.zh-CN.md">简体中文</a>

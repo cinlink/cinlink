@@ -5,6 +5,8 @@
 
 <p align="center">
   <strong>在你常用的 AI 助手里剪视频</strong><br>
+  <a href="https://github.com/cinlink/cinlink/releases/latest"><strong>↓ 下载 macOS 版（Apple 芯片）</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/cinlink/cinlink/releases/latest"><strong>↓ 下载 Windows 版（x64）</strong></a><br>
   <a href="https://cinlink.ai/mcp/?lang=zh-Hans#setup">连接 AI 助手</a> ·
   <a href="https://cinlink.ai/#examples">观看官网案例</a> ·
   <a href="https://github.com/cinlink/cinlink/blob/main/README.md">English</a>

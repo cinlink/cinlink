@@ -35,14 +35,14 @@ A working connection returns the device status. The current bundle includes 18 e
 
 [Watch the original examples](https://cinlink.ai/#examples). Start with your own footage in the authorized project. Adapt the names, timing, and cues below to match your material.
 
-| Footage | Prompt to try |
-| --- | --- |
-| <img src="https://cinlink.ai/website/rose/cases/media/0-card.webp" alt="Interview" width="156"> | **Three interviews, one question**<br>“Find where each guest explains how they earned their first $100,000. Give each person a turn in a 40-second cut. Add names and captions so I can follow the changes of speaker.” |
-| <img src="https://cinlink.ai/website/rose/cases/media/1-card.webp" alt="Dubai trip" width="156"> | **Travel footage and a script**<br>“Group my Dubai clips by location, then follow the order of my narration. Hold the desert photo over the last sentence.” |
-| <img src="https://cinlink.ai/website/rose/cases/media/2-card.webp" alt="Headphone review" width="156"> | **A product demo you can hear**<br>“Label each headphone feature as I demonstrate it. Fade the station ambience when my finger touches the earcup. Keep my voice at the same level.” |
-| <img src="https://cinlink.ai/website/rose/cases/media/3-card.webp" alt="Milk pouring tutorial" width="156"> | **A tutorial timed to the voiceover**<br>“Cut to the close-up when the milk starts pouring. When I say to leave some space, add an arrow pointing to the gap between the milk and the rim.” |
-| <img src="https://cinlink.ai/website/rose/cases/media/4-card.webp" alt="Guest reaction" width="156"> | **Reaction clips with context**<br>“Make a separate short for every time the guest wearing blue laughs. Start each one with the line that made her laugh.” |
-| <img src="https://cinlink.ai/website/rose/cases/media/5-card.webp" alt="Presenter" width="156"> | **One delivery from several takes**<br>“Compare my takes line by line. Keep the clearest delivery, remove restarts, and play back each join so I can check the pacing.” |
+| Video | Prompt to try |
+| :---: | --- |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-A.mp4"><img src="https://cinlink.ai/website/rose/cases/media/0-card.webp" alt="Interview" width="156"><br>▶ Play demo</a> | **Three interviews, one question**<br>“Find where each guest explains how they earned their first $100,000. Give each person a turn in a 40-second cut. Add names and captions so I can follow the changes of speaker.” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-B.mp4"><img src="https://cinlink.ai/website/rose/cases/media/1-card.webp" alt="Dubai trip" width="156"><br>▶ Play demo</a> | **Travel footage and a script**<br>“Group my Dubai clips by location, then follow the order of my narration. Hold the desert photo over the last sentence.” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-C.mp4"><img src="https://cinlink.ai/website/rose/cases/media/2-card.webp" alt="Headphone review" width="156"><br>▶ Play demo</a> | **A product demo you can hear**<br>“Label each headphone feature as I demonstrate it. Fade the station ambience when my finger touches the earcup. Keep my voice at the same level.” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-D.mp4"><img src="https://cinlink.ai/website/rose/cases/media/3-card.webp" alt="Milk pouring tutorial" width="156"><br>▶ Play demo</a> | **A tutorial timed to the voiceover**<br>“Cut to the close-up when the milk starts pouring. When I say to leave some space, add an arrow pointing to the gap between the milk and the rim.” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-E-web.mp4"><img src="https://cinlink.ai/website/rose/cases/media/4-card.webp" alt="Guest reaction" width="156"><br>▶ Play demo</a> | **Reaction clips with context**<br>“Make a separate short for every time the guest wearing blue laughs. Start each one with the line that made her laugh.” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-F.mp4"><img src="https://cinlink.ai/website/rose/cases/media/5-card.webp" alt="Presenter" width="156"><br>▶ Play demo</a> | **One delivery from several takes**<br>“Compare my takes line by line. Keep the clearest delivery, remove restarts, and play back each join so I can check the pacing.” |
 
 ## Manual installation
 

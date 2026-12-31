@@ -35,14 +35,14 @@
 
 [观看官网演示](https://cinlink.ai/#examples)。先在已授权的项目里准备好自己的素材，再把指令中的人物、时长和动作换成实际内容。
 
-| 素材 | 可以这样说 |
-| --- | --- |
-| <img src="https://cinlink.ai/website/rose/cases/media/0-card.webp" alt="播客访谈" width="156"> | **三位嘉宾聊同一个问题**<br>“找出三位嘉宾各自讲到赚得第一个 10 万美元的片段，剪成 40 秒。每人保留一句关键回答，切换嘉宾时标出姓名，并加上字幕。” |
-| <img src="https://cinlink.ai/website/rose/cases/media/1-card.webp" alt="迪拜旅行" width="156"> | **按旅行脚本配画面**<br>“把迪拜的素材按地点分组，再按旁白顺序选镜头。最后一句旁白响起时切到沙漠照片，停留到片尾。” |
-| <img src="https://cinlink.ai/website/rose/cases/media/2-card.webp" alt="耳机测评" width="156"> | **用声音演示降噪效果**<br>“每展示一个耳机功能就加一个短标题。手指轻触耳罩时，让车站的环境声逐渐淡出，保持我的人声音量不变。” |
-| <img src="https://cinlink.ai/website/rose/cases/media/3-card.webp" alt="倒牛奶教程" width="156"> | **让教程画面跟上讲解**<br>“开始倒牛奶时切到特写。旁白说到要留一点空间时，加个箭头指向牛奶液面和杯口之间的空隙。” |
-| <img src="https://cinlink.ai/website/rose/cases/media/4-card.webp" alt="嘉宾反应" width="156"> | **把笑点剪成独立短片**<br>“找出穿蓝衣服的嘉宾每次笑出声的地方，每次单独剪一条。开头保留逗笑她的那句话，让观众听懂笑点。” |
-| <img src="https://cinlink.ai/website/rose/cases/media/5-card.webp" alt="口播录制" width="156"> | **从多次重录中选出流畅口播**<br>“逐句对比几次录制，保留表达最清楚的一遍，删掉说到一半又重来的部分。把每个接点前后放给我听，方便检查节奏。” |
+| 案例视频 | 可以这样说 |
+| :---: | --- |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-A.mp4"><img src="https://cinlink.ai/website/rose/cases/media/0-card.webp" alt="播客访谈" width="156"><br>▶ 观看演示</a> | **三位嘉宾聊同一个问题**<br>“找出三位嘉宾各自讲到赚得第一个 10 万美元的片段，剪成 40 秒。每人保留一句关键回答，切换嘉宾时标出姓名，并加上字幕。” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-B.mp4"><img src="https://cinlink.ai/website/rose/cases/media/1-card.webp" alt="迪拜旅行" width="156"><br>▶ 观看演示</a> | **按旅行脚本配画面**<br>“把迪拜的素材按地点分组，再按旁白顺序选镜头。最后一句旁白响起时切到沙漠照片，停留到片尾。” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-C.mp4"><img src="https://cinlink.ai/website/rose/cases/media/2-card.webp" alt="耳机测评" width="156"><br>▶ 观看演示</a> | **用声音演示降噪效果**<br>“每展示一个耳机功能就加一个短标题。手指轻触耳罩时，让车站的环境声逐渐淡出，保持我的人声音量不变。” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-D.mp4"><img src="https://cinlink.ai/website/rose/cases/media/3-card.webp" alt="倒牛奶教程" width="156"><br>▶ 观看演示</a> | **让教程画面跟上讲解**<br>“开始倒牛奶时切到特写。旁白说到要留一点空间时，加个箭头指向牛奶液面和杯口之间的空隙。” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-E-web.mp4"><img src="https://cinlink.ai/website/rose/cases/media/4-card.webp" alt="嘉宾反应" width="156"><br>▶ 观看演示</a> | **把笑点剪成独立短片**<br>“找出穿蓝衣服的嘉宾每次笑出声的地方，每次单独剪一条。开头保留逗笑她的那句话，让观众听懂笑点。” |
+| <a href="https://cinlink.ai/website/rose/cases/media/demo-F.mp4"><img src="https://cinlink.ai/website/rose/cases/media/5-card.webp" alt="口播录制" width="156"><br>▶ 观看演示</a> | **从多次重录中选出流畅口播**<br>“逐句对比几次录制，保留表达最清楚的一遍，删掉说到一半又重来的部分。把每个接点前后放给我听，方便检查节奏。” |
 
 ## 手动安装
 
